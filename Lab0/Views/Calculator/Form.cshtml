@@ -1,0 +1,31 @@
+@model dynamic
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h2>Calc</h2>
+<form method="post" action="/Calcu/Result">
+    <div class="mb-4">
+        <label clas="form-label" for="">Liczba 1 </label>
+        <input class="form-control" type="number" id="x" name="x" step="0.1"/>
+    </div>
+   
+    <div class="mb-4">
+        <label clas="form-label" for="">Operator</label>
+        <select class="form-control" name="operator" id="op">
+            <option value="Add">+</option>
+            <option value="Sub">-</option>
+            <option value="Mul">*</option>
+            <option value="Div">/</option>
+        </select>
+    </div>
+    <div class="mb-4">
+        <label clas="form-label" for="">Liczba 2 </label>
+        <input class="form-control" type="number" id="y" name="y" step="0.1"/>
+    </div>
+    <div class="mb-4">
+        <input class="btn btn-outline-primary" type="submit" value="licz"/>
+    </div>
+</form>

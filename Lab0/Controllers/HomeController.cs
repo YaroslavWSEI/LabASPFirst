@@ -32,7 +32,7 @@ public class HomeController : Controller
 
     public IActionResult age(DateTime date)
     {
-        ViewBag.Age = DateTime.Year - date.Now.Year;
+       
         return View();
     }
 
