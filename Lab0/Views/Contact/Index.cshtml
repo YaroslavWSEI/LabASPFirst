@@ -1,0 +1,33 @@
+@model List<Contact>
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h2>Contact</h2>
+<a class="btn-outline-primary"asp-controller="Contact" asp-action="Create">Add contact</a>
+<table class="table">
+    <thead>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Operation</th>
+    </thead>
+    <tbody>
+    
+    
+    @{
+        foreach (var contact in Model)
+        {
+            <tr>
+                <td>@contact.Name</td>
+                <td>@contact.Email</td>
+                <td>
+                    <a class="btn btn-primary">Edit</a>
+                    <a class="btn btn-success"asp-controller="Contact" asp-action="Details" asp-route-id="@contact.Id">Sczegoly</a>
+                    <a class="btn btn-danger">Delete</a>
+                </td>
+            </tr>   
+        }
+    }
+    </tbody>
+</table>

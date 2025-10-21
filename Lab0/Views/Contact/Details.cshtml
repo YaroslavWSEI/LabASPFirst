@@ -1,0 +1,15 @@
+@model Contact
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h2>Not found </h2>
+<h4>Name</h4>
+<h3>@Model.Name</h3>
+<h4>Email</h4>
+<h4>@Model.Email</h4>
+<h3>Birthday</h3>
+<h4>@Model.BirthDate</h4>
+<button class="btn-outline-primary" type="submit" asp-action="Index"></button>
