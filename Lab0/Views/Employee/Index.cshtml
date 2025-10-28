@@ -1,0 +1,64 @@
+@model List<Lab0.Models.EmployeeModel>
+
+@{
+    ViewBag.Title = "Employees";
+    Layout = "_Layout";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="text-primary">Employees</h2>
+    <a asp-action="Create" class="btn btn-success">+ Add Employee</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">No employees found.</div>
+}
+else
+{
+    <table class="table table-hover align-middle">
+        <thead class="table-light">
+        <tr>
+            <th>Imię</th>
+            <th>Nazwisko</th>
+            <th>PESEL</th>
+            <th>Stanowisko</th>
+            <th>Oddział</th>
+            <th>Status</th>
+            <th></th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var emp in Model)
+        {
+            <tr>
+                <td>@emp.FirstName</td>
+                <td>@emp.LastName</td>
+                <td>@emp.PESEL</td>
+                <td>@emp.Position</td>
+                <td>@emp.Department</td>
+                <td>
+                    @if (emp.TerminationDate == null)
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Inactive</span>
+                    }
+                </td>
+                <td class="text-end">
+                    <a asp-action="Details" asp-route-id="@emp.Id" class="btn btn-sm btn-outline-primary">Details</a>
+                    <a asp-action="Edit" asp-route-id="@emp.Id" class="btn btn-sm btn-outline-warning">Edit</a>
+                    <form asp-action="DeleteConfirmed" asp-route-id="@emp.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-outline-danger"
+                                onclick="return confirm('Are you sure you want to delete this employee?')">
+                            Delete
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

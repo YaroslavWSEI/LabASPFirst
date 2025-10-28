@@ -1,0 +1,25 @@
+@model Lab0.Models.EmployeeModel
+
+@{
+    ViewBag.Title = "Employee Details";
+    Layout = "_Layout";
+}
+
+<h2 class="text-primary mb-4">Employee Details</h2>
+
+<div class="card shadow-sm p-4">
+    <dl class="row">
+        <dt class="col-sm-3">Imię</dt><dd class="col-sm-9">@Model.FirstName</dd>
+        <dt class="col-sm-3">Nazwisko</dt><dd class="col-sm-9">@Model.LastName</dd>
+        <dt class="col-sm-3">PESEL</dt><dd class="col-sm-9">@Model.PESEL</dd>
+        <dt class="col-sm-3">Stanowisko</dt><dd class="col-sm-9">@Model.Position</dd>
+        <dt class="col-sm-3">Oddział</dt><dd class="col-sm-9">@Model.Department</dd>
+        <dt class="col-sm-3">Data zatrudnienia</dt><dd class="col-sm-9">@Model.HireDate.ToShortDateString()</dd>
+        <dt class="col-sm-3">Data zwolnienia</dt><dd class="col-sm-9">@(Model.TerminationDate?.ToShortDateString() ?? "-")</dd>
+    </dl>
+
+    <div class="d-flex justify-content-between mt-3">
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-warning">Edit</a>
+        <a asp-action="Index" class="btn btn-outline-secondary">Back</a>
+    </div>
+</div>
