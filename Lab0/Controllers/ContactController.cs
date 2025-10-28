@@ -1,3 +1,7 @@
+using System;
+using System.Collections.Generic;
+using System.Collections.Immutable;
+using System.Linq;
 using Lab0.Models;
 using Microsoft.AspNetCore.Mvc;
 
@@ -5,50 +9,88 @@ namespace Lab0.Controllers;
 
 public class ContactController : Controller
 {
-    // GET
-    private static Dictionary<int, Contact> _contacts = new ()
+    private IContactService _contactService;
+
+    public ContactController(IContactService contactService)
     {
-        {1,new Contact()
-            {
-                Id=1,
-                Name="Husen",
-                Email="Husein@gmail.com",
-                BirthDate = DateOnly.FromDateTime(new DateTime(1990,1,1)),
-            }
-        }
-    };
-    private int i = 0;
+        _contactService = contactService;
+    }
+
+    private static int i = 2;
+    // GET
     public IActionResult Index()
     {
-        return View(_contacts.Values.ToList
-            ());
+        return View(_contactService.GetContacts());
     }
-    [HttpGet]
+
+    [HttpGet] // formularz
     public IActionResult Create()
     {
         return View();
     }
-    [HttpPost]
+
+    [HttpPost] // odbiór danych z formularza
     public IActionResult Create(Contact contact)
     {
         if (ModelState.IsValid)
         {
-            contact.Id = ++i;
-            _contacts.Add(contact.Id,contact);
+            _contactService.CreateContact(contact);
             return RedirectToAction("Index");
         }
+
         return View(contact);
     }
 
     public IActionResult Details(int id)
     {
-        if (_contacts.ContainsKey(id))
+        var contact = _contactService.GetContact(id);
+        if (contact is not null)
         {
-            return View(_contacts[id]);
+            return View(contact);
         }
-        else
-        {
             return NotFound();
+    }
+    [HttpGet]
+    public IActionResult Edit(int id)
+    {
+        var contact = _contactService.GetContact(id);
+        if (contact is not null)
+        {
+            return View(contact);
         }
+        return NotFound();
+    }
+
+    [HttpPost]
+    public IActionResult Edit(Contact contact)
+    {
+        if (ModelState.IsValid)
+        {
+            _contactService.UpdateContact(contact);
+            return RedirectToAction("Index");
+        }
+        return View(contact);
+    }
+
+    [HttpGet]
+    public IActionResult Delete(int id)
+    {
+        var contact = _contactService.GetContact(id);
+        if (contact is not null)
+        {
+            return View(contact);
+        }
+        return NotFound();
+    }
+
+    [HttpPost]
+    public IActionResult Delete(Contact contact)
+    {
+        var succes = _contactService.DeleteContactById(contact.Id);
+        if (succes)
+        {
+            return RedirectToAction("Index");
+        }
+        return BadRequest();
     }
 }

@@ -9,9 +9,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cb9dcb21-936e-493d-8fa9-e4c257424316" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/IContactService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/IContactServiceMemory.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Delete.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Edit.cshtml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Lab0.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Lab0.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Views/Shared/_Layout.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Shared/_Layout.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Controllers/ContactController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Controllers/ContactController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Models/Contact.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Models/Contact.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Create.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Create.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Index.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Employee/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Employee/Index.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Home/Privacy.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Home/Privacy.cshtml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,43 +31,37 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="Git.Settings">
-    <favorite-branches>
-      <branch-storage>
-        <map>
-          <entry type="REMOTE">
-            <value>
-              <list>
-                <branch-info repo="$PROJECT_DIR$" source="origin/lab03" />
-              </list>
-            </value>
-          </entry>
-        </map>
-      </branch-storage>
-    </favorite-branches>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="lab01" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "qrimosa"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;YaroslavWSEI&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/YaroslavWSEI/LabASPFirst.git",
-    "accountId": "f60f4150-281f-4d72-9320-f6b48959d4c1"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/YaroslavWSEI/LabASPFirst.git&quot;,
+    &quot;accountId&quot;: &quot;224d41bd-710d-4d42-bd6a-d7b682a26dc5&quot;
   }
-}]]></component>
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b95edcc1c50e44ebbf7efbbca83c493ee8e928/b8/2f5fb1bf/ExceptionDispatchInfo.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="33QPWy8xxaGHPZlHlwBaYczwR0p" />
+  <component name="ProjectLevelVcsManager">
+    <OptionsSetting value="false" id="Update" />
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -75,7 +78,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "settings.editor.selected.configurable": "CodeLensConfigurable",
     "settings.editor.splitter.proportion": "0.47148675",
     "vue.rearranger.settings.migration": "true"
   }
@@ -92,7 +95,6 @@
       <option name="SHOW_IIS_EXPRESS_OUTPUT" value="0" />
       <option name="SEND_DEBUG_REQUEST" value="1" />
       <option name="ADDITIONAL_IIS_EXPRESS_ARGUMENTS" value="" />
-      <option name="AUTO_ATTACH_CHILDREN" value="0" />
       <method v="2">
         <option name="Build" />
       </method>
@@ -108,7 +110,6 @@
       <option name="SHOW_IIS_EXPRESS_OUTPUT" value="0" />
       <option name="SEND_DEBUG_REQUEST" value="1" />
       <option name="ADDITIONAL_IIS_EXPRESS_ARGUMENTS" value="" />
-      <option name="AUTO_ATTACH_CHILDREN" value="0" />
       <method v="2">
         <option name="Build" />
       </method>
@@ -121,8 +122,10 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1759246358511</updated>
-      <workItem from="1759246363982" duration="482000" />
-      <workItem from="1761661566306" duration="583000" />
+      <workItem from="1759246363982" duration="1115000" />
+      <workItem from="1759850144779" duration="4039000" />
+      <workItem from="1760454430415" duration="4386000" />
+      <workItem from="1760703572687" duration="171000" />
     </task>
     <task id="LOCAL-00001" summary="first commit">
       <option name="closed" value="true" />
@@ -132,7 +135,31 @@
       <option name="project" value="LOCAL" />
       <updated>1759246482940</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="add private field">
+      <option name="closed" value="true" />
+      <created>1759247184304</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759247184304</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Lab01">
+      <option name="closed" value="true" />
+      <created>1759854149510</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759854149510</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Lab 2 Birth task not finished">
+      <option name="closed" value="true" />
+      <created>1760458772427</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1760458772427</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -140,10 +167,24 @@
   </component>
   <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="first commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="first commit" />
+    <MESSAGE value="add private field" />
+    <MESSAGE value="Lab01" />
+    <MESSAGE value="Lab 2 Birth task not finished" />
+    <option name="LAST_COMMIT_MESSAGE" value="" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -162,9 +203,5 @@
         </breakpoint>
       </breakpoints>
     </breakpoint-manager>
-  </component>
-  <component name="XSLT-Support.FileAssociations.UIState">
-    <expand />
-    <select />
   </component>
 </project>
