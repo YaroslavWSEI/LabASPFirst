@@ -9,18 +9,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cb9dcb21-936e-493d-8fa9-e4c257424316" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Lab0/Models/IContactService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Models/IContactServiceMemory.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Delete.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Edit.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Controllers/OrganizationController.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/AddDbContext.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/DbEmployeeService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/Organization.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/OrganizationContactModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_28_10_2025,_15_26_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_28_10_2025__15_26__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Controllers/ContactController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Controllers/ContactController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Lab0.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Lab0.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Lab0/Models/Contact.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Models/Contact.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Lab0/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Create.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Create.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Index.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Views/Employee/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Employee/Index.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Views/Home/Privacy.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Home/Privacy.cshtml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,7 +33,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="lab01" />
+        <entry key="$PROJECT_DIR$" value="lab04" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -54,6 +54,9 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b95edcc1c50e44ebbf7efbbca83c493ee8e928/b8/2f5fb1bf/ExceptionDispatchInfo.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -71,8 +74,9 @@
     ".NET Launch Settings Profile.Lab0: http.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "lab03",
+    "git-widget-placeholder": "lab05",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -126,6 +130,8 @@
       <workItem from="1759850144779" duration="4039000" />
       <workItem from="1760454430415" duration="4386000" />
       <workItem from="1760703572687" duration="171000" />
+      <workItem from="1761672325510" duration="63000" />
+      <workItem from="1762272501272" duration="4189000" />
     </task>
     <task id="LOCAL-00001" summary="first commit">
       <option name="closed" value="true" />
@@ -159,7 +165,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760458772427</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Lab 04">
+      <option name="closed" value="true" />
+      <created>1761672373276</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1761672373276</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -184,7 +198,8 @@
     <MESSAGE value="add private field" />
     <MESSAGE value="Lab01" />
     <MESSAGE value="Lab 2 Birth task not finished" />
-    <option name="LAST_COMMIT_MESSAGE" value="" />
+    <MESSAGE value="Lab 04" />
+    <option name="LAST_COMMIT_MESSAGE" value="Lab 04" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

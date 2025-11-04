@@ -18,4 +18,5 @@ public class Contact
     [Display(Name = "Data urodzin")]
     [DataType(DataType.Date)]
     public DateOnly BirthDate { get; set; }
+    public Oragization Organization { get; set; } 
 }
