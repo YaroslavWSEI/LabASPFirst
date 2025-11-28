@@ -9,18 +9,32 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cb9dcb21-936e-493d-8fa9-e4c257424316" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Lab0/Controllers/OrganizationController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Models/AddDbContext.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Models/DbEmployeeService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Models/Organization.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab0/Models/OrganizationContactModel.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_28_10_2025,_15_26_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/shelf/Uncommitted_changes_before_Checkout_at_28_10_2025__15_26__Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/ContactDbService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/ContactMemoryService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/EmployeeDbService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Models/IEmployeeService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Organization/Create.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Organization/Delete.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Organization/Details.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Organization/Edit.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab0/Views/Organization/Index.cshtml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab0/Lab0.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Lab0.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Controllers/ContactController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Controllers/ContactController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Controllers/EmployeeController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Controllers/EmployeeController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Controllers/OrganizationController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Controllers/OrganizationController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Models/AddDbContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Models/AddDbContext.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Lab0/Models/Contact.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Models/Contact.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Models/DbEmployeeService.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Models/IContactService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Models/IContactService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Models/IContactServiceMemory.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Models/Organization.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Models/Organization.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Lab0/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Create.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Create.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Delete.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Delete.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Details.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Details.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Edit.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Edit.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Contact/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Contact/Index.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab0/Views/Shared/_Layout.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab0/Views/Shared/_Layout.cshtml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,11 +61,13 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/YaroslavWSEI/LabASPFirst.git&quot;,
-    &quot;accountId&quot;: &quot;224d41bd-710d-4d42-bd6a-d7b682a26dc5&quot;
+    &quot;accountId&quot;: &quot;f60f4150-281f-4d72-9320-f6b48959d4c1&quot;
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b95edcc1c50e44ebbf7efbbca83c493ee8e928/b8/2f5fb1bf/ExceptionDispatchInfo.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Lab0/Models/EmployeeDbService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Lab0/Models/IEmployeeService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Lab0/Views/Organization/Create.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProblemsViewState">
@@ -69,24 +85,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Launch Settings Profile.Lab0: http.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "lab05",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "CodeLensConfigurable",
-    "settings.editor.splitter.proportion": "0.47148675",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Launch Settings Profile.Lab0: http.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;lab05&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;CodeLensConfigurable&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.47148675&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Launch Settings Profile.Lab0: http">
     <configuration name="Lab0: http" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/Lab0/Lab0.csproj" />
@@ -132,6 +149,8 @@
       <workItem from="1760703572687" duration="171000" />
       <workItem from="1761672325510" duration="63000" />
       <workItem from="1762272501272" duration="4189000" />
+      <workItem from="1763998050982" duration="1691000" />
+      <workItem from="1764009716426" duration="1286000" />
     </task>
     <task id="LOCAL-00001" summary="first commit">
       <option name="closed" value="true" />

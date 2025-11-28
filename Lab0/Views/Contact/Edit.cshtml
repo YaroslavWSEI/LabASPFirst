@@ -6,24 +6,22 @@
 }
 
 <h2>Edytuj kontakt</h2>
-<form method="post" asp-action="Edit">
+<form asp-action="Edit" method="post">
     <input asp-for="Id"/>
-    <div class="mb-2">
-        <label class="form-label" asp-for="Name">Name</label>
+    <div class="mb-3">
+        <label class="form-label" asp-for="Name"></label>
         <input class="form-control" asp-for="Name"/>
         <span class="text-danger" asp-validation-for="Name"></span>
     </div>
-    <div class="mb-2">
-        <label class="form-label" asp-for="Email">Email</label>
+
+    <div class="mb-3">
+        <label class="form-label" asp-for="Email"></label>
         <input class="form-control" asp-for="Email"/>
         <span class="text-danger" asp-validation-for="Email"></span>
     </div>
-    <div class="mb-2">
-        <label class="form-label" asp-for="BirthDate">Birthday</label>
-        <input class="form-control" asp-for="BirthDate"/>
-        <span class="text-danger" asp-validation-for="BirthDate"></span>
+
+    <div class="mb-3">
+        <button class="btn btn-primary" type="submit">Zapisz</button>
     </div>
-    <div class="mb-2">
-        <button class="btn-outline-primary" type="submit">Sigma</button>
-    </div>
+
 </form>

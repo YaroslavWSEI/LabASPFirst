@@ -4,8 +4,9 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
-builder.Services.AddTransient<IContactService, DbEmployeeService>();
-builder.Services.AddDbContext<AddDbContext>();
+builder.Services.AddDbContext<AppDbContext>();
+builder.Services.AddTransient<IContactService, ContactDbService>();
+builder.Services.AddTransient<IEmployeeService, EmployeeDbService>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

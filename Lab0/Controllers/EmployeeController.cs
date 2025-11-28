@@ -1,26 +1,26 @@
 using Microsoft.AspNetCore.Mvc;
 using Lab0.Models;
-using System.Collections.Generic;
-using System.Linq;
 
 namespace Lab0.Controllers
 {
     public class EmployeeController : Controller
     {
-        private static readonly Dictionary<int, EmployeeModel> _employees = new();
-        private static int _nextId = 1;
+        private readonly IEmployeeService _service;
+
+        public EmployeeController(IEmployeeService service)
+        {
+            _service = service;
+        }
 
         public IActionResult Index()
         {
-            return View(_employees.Values.ToList());
+            return View(_service.GetEmployees());
         }
 
         public IActionResult Details(int id)
         {
-            if (!_employees.ContainsKey(id))
-                return NotFound();
-
-            return View(_employees[id]);
+            var emp = _service.GetEmployeeById(id);
+            return emp == null ? NotFound() : View(emp);
         }
 
         public IActionResult Create()
@@ -35,17 +35,14 @@ namespace Lab0.Controllers
             if (!ModelState.IsValid)
                 return View(employee);
 
-            employee.Id = _nextId++;
-            _employees[employee.Id] = employee;
+            _service.AddEmployee(employee);
             return RedirectToAction(nameof(Index));
         }
 
         public IActionResult Edit(int id)
         {
-            if (!_employees.ContainsKey(id))
-                return NotFound();
-
-            return View(_employees[id]);
+            var emp = _service.GetEmployeeById(id);
+            return emp == null ? NotFound() : View(emp);
         }
 
         [HttpPost]
@@ -55,19 +52,21 @@ namespace Lab0.Controllers
             if (!ModelState.IsValid)
                 return View(employee);
 
-            _employees[employee.Id] = employee;
+            _service.UpdateEmployee(employee);
             return RedirectToAction(nameof(Index));
+        }
+
+        public IActionResult Delete(int id)
+        {
+            var emp = _service.GetEmployeeById(id);
+            return emp == null ? NotFound() : View(emp);
         }
 
         [HttpPost]
         [ValidateAntiForgeryToken]
         public IActionResult DeleteConfirmed(int id)
         {
-            if (_employees.ContainsKey(id))
-            {
-                _employees.Remove(id);
-            }
-
+            _service.DeleteEmployee(id);
             return RedirectToAction(nameof(Index));
         }
     }
