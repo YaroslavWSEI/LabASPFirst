@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
 
-namespace Lab07.Models.Movies;
+namespace Lab07.models.movies;
 
 public partial class MoviesContext : DbContext
 {
@@ -48,6 +48,11 @@ public partial class MoviesContext : DbContext
     public virtual DbSet<ProductionCompany> ProductionCompanies { get; set; }
 
     public virtual DbSet<ProductionCountry> ProductionCountries { get; set; }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+#warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
+        => optionsBuilder.UseSqlite("data source=C:\\Users\\yaros\\RiderProjects\\LabASPFirst\\Lab07\\movies.db");
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Country>(entity =>
@@ -237,9 +242,7 @@ public partial class MoviesContext : DbContext
         modelBuilder.Entity<MovieCompany>(entity =>
         {
             entity
-                .HasNoKey()
-                .ToTable("movie_company");
-
+                .HasKey(e => new { e.MovieId, e.CompanyId });
             entity.Property(e => e.CompanyId)
                 .HasDefaultValueSql("NULL")
                 .HasColumnType("INT")
@@ -248,9 +251,8 @@ public partial class MoviesContext : DbContext
                 .HasDefaultValueSql("NULL")
                 .HasColumnType("INT")
                 .HasColumnName("movie_id");
-
+            entity.ToTable("movie_company");
             entity.HasOne(d => d.Company).WithMany().HasForeignKey(d => d.CompanyId);
-
             entity.HasOne(d => d.Movie).WithMany().HasForeignKey(d => d.MovieId);
         });
 

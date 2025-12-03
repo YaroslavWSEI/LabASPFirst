@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Lab07.Models.Movies;
+namespace Lab07.models.movies;
 
 public partial class MovieCompany
 {

@@ -1,4 +1,4 @@
-using Lab07.Models.Movies;
+using Lab07.models.movies;
 using Microsoft.EntityFrameworkCore;
 
 namespace Lab07;
@@ -8,14 +8,10 @@ public class Program
     public static void Main(string[] args)
     {
         var builder = WebApplication.CreateBuilder(args);
-        
+    
         // Add services to the container.
-        builder.Services.AddDbContext<MoviesContext>(options =>
-        {
-            options.UseSqlite(builder.Configuration["MoviesDatabase:ConnectionString"]);
-        });
         builder.Services.AddControllersWithViews();
-
+        builder.Services.AddDbContext<MoviesContext>();
         var app = builder.Build();
 
         // Configure the HTTP request pipeline.
@@ -30,7 +26,7 @@ public class Program
         app.UseRouting();
 
         app.UseAuthorization();
-        
+
         app.MapStaticAssets();
         app.MapControllerRoute(
                 name: "default",
