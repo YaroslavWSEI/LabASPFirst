@@ -11,18 +11,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cb9dcb21-936e-493d-8fa9-e4c257424316" name="Changes" comment="Generowanie widoka">
-      <change afterPath="$PROJECT_DIR$/Lab07/Controllers/CompaniesApiController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab07/Models/MovieModel.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab07/Models/PagingListAsync.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LabASP/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Controllers/MovieController.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Models/Movies/MoviesContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/Models/Movies/MoviesContext.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Views/Movie/Create.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/Views/Movie/Create.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Views/Movie/Delete.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/Views/Movie/Delete.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Views/Movie/Details.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/Views/Movie/Details.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Views/Movie/Edit.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/Views/Movie/Edit.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/Views/Movie/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/Views/Movie/Index.cshtml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Lab07/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab07/wwwroot/favicon.ico" beforeDir="false" afterPath="$PROJECT_DIR$/Lab07/wwwroot/favicon.ico" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -86,7 +76,7 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;lab07&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
